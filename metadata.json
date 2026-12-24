@@ -1,0 +1,6 @@
+{
+  "name": "مخارج خانه",
+  "description": "اپلیکیشن کاملاً آفلاین برای ثبت و مدیریت مخارج روزانه و ماهانه خانه با تقویم شمسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

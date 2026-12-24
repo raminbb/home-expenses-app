@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">مخارج خانه</string>
+    <string name="tab_dashboard">داشبورد</string>
+    <string name="tab_expenses">مخارج</string>
+    <string name="tab_recurring">ثابت‌ها</string>
+    <string name="tab_reports">گزارش و پشتیبان</string>
+    <string name="action_add_expense">افزودن خرج</string>
+    <string name="action_save">ثبت</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_undo">بازگردانی</string>
+    <string name="action_skip">رد کردن</string>
+    <string name="currency_toman">تومان</string>
+    <string name="payment_card">کارت</string>
+    <string name="payment_cash">نقدی</string>
+    <string name="offline_badge">کاملاً آفلاین</string>
+    <string name="content_desc_prev_month">ماه قبل</string>
+    <string name="content_desc_next_month">ماه بعد</string>
+    <string name="content_desc_add_expense">ثبت خرج جدید</string>
+    <string name="content_desc_delete">حذف</string>
+    <string name="content_desc_edit">ویرایش</string>
+</resources>
